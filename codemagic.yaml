@@ -6,7 +6,8 @@ workflows:
     environment:
       xcode: 16.4
       vars:
-        PROJECT_ZIP_URL: "https://filebin.net/yidhra-xcode-v11-20261118175909/yidhra-xcode-v11.zip"
+        PROJECT_ZIP_URL: "https://github.com/sxh1287056665/mgbuster-ios/releases/download/p49-r401-r403/rina-xcode-flat49.zip"
+        INPUT_SHA256: "0eedaab0a3469625ec00c518cefe587fe86079ca953ea0f18844ef02db02c432"
         XCODE_PROJECT: Unity-iPhone.xcodeproj
         XCODE_SCHEME: Unity-iPhone
         BUNDLE_ID: com.whitepeach.thebloodofyidhra
@@ -18,6 +19,8 @@ workflows:
           mkdir -p /tmp/proj
           curl -fL --retry 3 --retry-delay 5 -o /tmp/project.zip "$PROJECT_ZIP_URL"
           ls -l /tmp/project.zip
+          echo "$INPUT_SHA256  /tmp/project.zip" | shasum -a 256 -c -
+          echo "input sha256 verified: $INPUT_SHA256"
           ditto -x -k /tmp/project.zip /tmp/proj
           test -d "/tmp/proj/$XCODE_PROJECT"
           test -f "/tmp/proj/$XCODE_PROJECT/project.pbxproj"
