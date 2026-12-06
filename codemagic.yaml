@@ -6,8 +6,8 @@ workflows:
     environment:
       xcode: 16.4
       vars:
-        PROJECT_ZIP_URL: "https://github.com/sxh1287056665/mgbuster-ios/releases/download/p50-station-flow/rina-xcode-flat50.zip"
-        INPUT_SHA256: "d678080474e2cc8aed85985b3238dfad4e12b7ab0ee594ae09b4426bad0e0d34"
+        PROJECT_ZIP_URL: "https://github.com/sxh1287056665/mgbuster-ios/releases/download/p51-three-device-feedback/rina-xcode-flat51.zip"
+        INPUT_SHA256: "25700e927ef39853dc341634d055d633b4cc0abd96e700f4c9ca02da7c200421"
         XCODE_PROJECT: Unity-iPhone.xcodeproj
         XCODE_SCHEME: Unity-iPhone
         BUNDLE_ID: com.whitepeach.thebloodofyidhra
