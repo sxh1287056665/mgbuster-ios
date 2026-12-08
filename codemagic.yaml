@@ -6,8 +6,8 @@ workflows:
     environment:
       xcode: 16.4
       vars:
-        PROJECT_ZIP_URL: "https://github.com/sxh1287056665/mgbuster-ios/releases/download/p51-three-device-feedback/rina-xcode-flat51.zip"
-        INPUT_SHA256: "25700e927ef39853dc341634d055d633b4cc0abd96e700f4c9ca02da7c200421"
+        PROJECT_ZIP_URL: "https://github.com/sxh1287056665/mgbuster-ios/releases/download/p52-restrict-clothes-escape/rina-xcode-flat52.zip"
+        INPUT_SHA256: "3cba674cc865dd9ba367264891207a0df8a0c3e358e59e1d1e302ce078db0e9d"
         XCODE_PROJECT: Unity-iPhone.xcodeproj
         XCODE_SCHEME: Unity-iPhone
         BUNDLE_ID: com.whitepeach.thebloodofyidhra
